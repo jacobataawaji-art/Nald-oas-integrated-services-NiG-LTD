@@ -1,0 +1,1059 @@
+*{
+    margin: 0 0;
+}
+/* body styles goes here */
+body{
+    background: whitesmoke;
+}
+/* this is a style for the header caryin the navigation links */
+/* HEADER */
+.first-header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 80px;
+  background: #fff;
+  border-bottom: 2px solid rgb(22, 11, 116);
+  z-index: 1000;
+}
+/* iner */
+.header-inner {
+  max-width: 1200px;
+  margin: auto;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LOGO */
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+/* NAV (DESKTOP) */
+#mainNav {
+  display: flex;
+}
+
+/* for the button with a fa fa call */
+.button3 a{
+    text-decoration: none;
+    color: white;
+    font-weight: bolder;
+}
+#mainNav .button3{
+display: none;
+}
+
+#mainNav .social{
+    display: none;
+}
+#mainNav a {
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  color: gray;
+}
+
+/* HAMBURGER */
+.menu-toggle {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+  margin-right: 14px;
+  color: rgb(22, 11, 116);
+}
+
+/* CLOSE ICON */
+.close-menu {
+  display: none;
+  font-size: 26px;
+  color: white;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .button3 {
+    display: none;
+  }
+
+  #mainNav {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 260px;
+    height: 100vh;
+    background: rgb(22, 11, 116);
+    padding: 30px;
+    flex-direction: column;
+    transition: right 0.3s ease;
+    z-index: 3000;
+  }
+
+  #mainNav a {
+    color: white;
+    font-size: 22px;
+    margin: 15px 0;
+    font-weight: bolder;
+  }
+
+  #mainNav .button3{
+        display: block;
+       background-color: #144ab8;
+       margin-right: 30px;    
+        
+}
+
+#mainNav .social{
+    display: flex;
+     
+       margin-right: 3px;  
+}
+
+  #mainNav.active {
+    right: 0;
+  }
+
+  .close-menu {
+    display: block;
+    align-self: flex-end;
+  }
+}
+
+/* OFFSET FIX FOR FIXED HEADER */
+main, section {
+  scroll-margin-top: 90px;
+}
+
+/* nav links styles for flex */
+.flex-contaier{
+    display: flex;
+    justify-content: space-between;
+   align-items: center;
+
+}
+/* log styles goes here  */
+.logo{
+margin-left: 80px;
+    display: flex;
+    align-items: center;
+}
+/* h2 styles as the name says */
+h2{
+   margin: 15px;
+    color: rgb(22, 11, 116);
+    font-size: 30px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+
+
+
+/* nav links sytles fo spacing color font size and the rest */
+
+nav a{
+    text-decoration: none;
+    color: gray;
+    font-weight: bold;
+    margin: 15px;
+   font-family: monospace;
+font-size: 20px;
+}
+/* hover */
+a:hover{
+    color: blue;
+    opacity: 0.5;
+}
+
+/* HERO BUTTON WRAPPER */
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+/* Make anchor behave like button */
+.hero-buttons a {
+  text-decoration: none;
+  display: inline-block;
+}
+
+/* general butoon styles goes here */
+
+.button3{
+text-decoration: none;
+  margin-right: 80px;
+  padding: 10px 20px;
+  border: rgb(22, 11, 116);
+  color: white;
+  font-size: large;
+    border-radius: 10px;
+    opacity: calc(0.8);
+    background:  rgb(22, 11, 116); 
+    align-content: center;
+    
+}
+/* the home image and the sitting rom style goes her */
+.hero{
+  background:linear-gradient(#0008,#0008),
+  url("Siting\ room.jpeg") center/cover;
+  padding-top: 10rem;
+ padding-bottom: 10rem;
+   text-align:center; 
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+ 
+   color:#fff;
+   
+
+  min-height: calc(100vh - 80px);
+  padding-top: 10rem;
+
+
+}
+
+
+/* same thing for h1 you get it */
+
+h1{
+    font-size: 60px;
+    font-weight: bolder;
+    
+    padding-top: 24px;
+    padding-bottom: 1px;
+}
+/* the p that is under it goes here you get it */
+.pp{
+    font-size: 24px;
+}
+/* these beutiful botton stil very coll i hype my self */
+.button1,
+.button2{ 
+  padding: 20px 30px;
+  margin-top: 3px;
+ margin-right: 12px;
+  border: rgb(22, 11, 116);
+  color: white;
+  font-size: large;
+    border-radius: 10px;
+   
+    background:  rgb(22, 11, 116);
+
+}
+/* the left one is different stil */
+.button1{
+    background-color: white;
+    color: #000;
+    padding: 20px 30px;
+    
+}
+/* buton hovers still cool bro */
+
+.button2:hover{
+color: rgb(19, 22, 231);
+background-color: #fff;
+}
+
+.button1:hover{
+color:#fff;
+background-color:   rgb(22, 11, 116);
+}
+
+.button3 a{
+    text-decoration: none;
+}
+.button3:hover,
+.button3 a:hover{
+    
+color: #fff;
+
+background-color: rgb(19, 22, 231);
+}
+/*  for the fa fa phone button3 is the frist button ever on the page with a call fa fa phone */
+
+i{
+    margin: 7px;
+    color: white;
+
+}
+/* these are those beutiful fa fa display with the blue backgriund */
+.flex-container{
+    background: linear-gradient( to left, blue, rgb(22, 11, 116));
+    display: flex;
+    padding: 4rem;
+    color: #fff;
+    justify-content: space-between;
+    align-content: center;
+}
+/* the cricle shape carry the fa fa stuffs  */
+.icon{
+    width: 70px;
+    height: 70px;
+    background-color: rgb(102, 136, 207);
+    border-radius: 50%;
+  overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   margin: 12px;
+
+}
+/* the texts that are under you get it  */
+.items{
+    justify-items: center;
+}
+
+/* the frist text says insered and trusted */
+.features{
+    font-size: 24px;
+    font-family: Arial, Helvetica, sans-serif;
+   margin: 12px;
+
+}
+/* the p elements under  */
+p{
+    font-size: 17px;
+}
+/* why choose us styles  and the about us you get baby*/
+.heading{
+    text-align: center;
+    font-size: 36px;
+    margin: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+/* the aboust text under the manin abouts us */
+p.features-paragraph{
+    text-align: center;
+    font-size: 20px;
+    margin: 0 150px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(112, 108, 108);
+    font-weight: bolder;
+    text-align: justify;
+    text-wrap: initial;
+   
+
+}
+/* this for the beutiful about section bro */
+#about{
+    scroll-margin-top: 80px;
+    background-color: white;
+    padding: 2rem;
+    border-radius: 24px;
+   margin: 40px;
+}
+/* the shaking hands imag */
+.trust{
+    width: 100px;
+    height: 200px;
+   
+   
+    margin: 0 20px 10px 0;
+}
+/* these are all the the fa fa icons on the services section bro */
+.fas.fa-soap.fa-1x,
+.fas.fa-baby.fa-1x,
+.fas.fa-shield-alt.fa-1x,
+.fas.fa-car.fa-1x,
+.fas.fa-utensils.fa-1x,
+.fas.fa-broom.fa-1x,
+.fas.fa-home-alt.fa-1x{
+    color: rgb(22, 11, 116);
+}
+
+/* this is time to style the service section it complex though */
+
+/* berfore that the section background is white  */
+#ourservice{
+
+scroll-margin: 80px;
+scroll-behavior: smooth;
+}
+/* heading of the .ourServices section */
+.ourServices{
+    text-align: center;
+    color: rgb(22, 11, 116);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+/* this the list of service styles  */
+.service{
+   
+    text-align: center;
+    font-weight: lighter;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0%;
+}
+/* these are the p elemen with fa fa icons */
+.pwithicons2{
+    text-align: center;
+    font-size: 25px;
+    color: rgb(54, 51, 51);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-bottom: 12px;
+    background-color: #fff;
+     width: 500px;
+    height: 55px;
+     border-radius: 12px;
+    font-weight: bold;
+    
+    
+}
+/* these are the p element  with those smaler icon blue to say bro understanting the code right */
+.pwithicons{
+    position: absolute;
+  bottom: 0;              /* change to center if you want */
+  left: px;
+  width: 88%;
+  padding: 11px;                           /* feel fre to heck out the code is it clean or too much or rubbish it can never be rubish */
+  margin: 0;
+  color: #fff;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.6); /* dark overlay */
+   font-size: 25px;
+   
+}
+
+
+
+
+
+
+
+.pwithicons1{
+    text-align: center;
+    font-size: larger;
+    color: rgb(54, 51, 51);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-bottom: 12px;
+
+}
+
+.pwithicons3{
+    text-align: center;
+    font-size: larger;
+    color: rgb(54, 51, 51);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-bottom: 12px;
+
+}
+
+
+
+
+
+/* this is for the services section images */
+.grid1 img{
+    width: 500px;
+    height: 350px;
+    border-radius: 12px;
+    position: relative;
+}
+
+
+
+
+.grid img{
+ width: 300px;
+ height: 250px;
+ border-radius: 12px;
+   object-fit: cover;
+  display: block;
+
+}
+/* .grid1{
+    display: grid;
+    grid-template-columns:500px 500px;
+    grid-template-rows: 400px 400px;
+    gap: 20px;
+    justify-content: center;}
+    */
+   
+  .grid1 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 items per row */
+  grid-template-rows: repeat(2, auto);   /* 2 rows */
+  gap: 24px;
+}
+
+.items {
+  position: relative;
+ overflow: hidden;
+}
+
+.grid1 img {
+  width: 95%;
+  height: 320px;          /* BIG image */
+  object-fit: cover;
+  display: block;
+}
+
+
+/* overlay text */
+.pwithicons2 {
+  position: absolute;
+  bottom: 0;              /* change to center if you want */
+  left: 16px;
+  width: 91%;
+  padding: 12px;
+  margin: 0;
+  color: #fff;
+  font-weight: bold;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.6); /* dark overlay */
+}
+
+
+/* this for the secon face of the services image */
+
+.grid{
+    display: grid;
+    
+grid-template-columns: repeat(auto-fit, minmax(600px, 1fr));
+    gap: 5px;
+    justify-content: center;
+   
+    border-radius: 24px;
+}
+.cooks{
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+}
+.ma{
+    margin-top: 100px;
+}
+
+
+/* here this  */
+
+
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+/* this is those ones that have tick sing on the list */
+.service-card {
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+/* this is the service hover right */
+.service-card:hover {
+    transform: translateY(-6px);
+}
+/* the card image  */
+.service-card img {
+    width: 100%;
+    object-fit: cover;
+}
+/* the contant */
+.content {
+    padding: 22px;
+}
+
+.content h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #111;
+}
+
+.content p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.content ul {
+    list-style: none;
+}
+
+.content ul li {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+}
+
+.content ul li::before {
+    content: "✔";
+    color: #1bbf5c;
+    margin-right: 10px;
+    font-size: 14px;
+}
+ html {
+    scroll-padding-top: 80px;
+}
+
+/* QUOTE SECTION */
+.quote-section {
+  padding: 4rem 1rem;
+  background: #f5f7f8;
+}
+
+.quote-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+
+}
+
+/* LEFT SIDE */
+.quote-info h2 {
+  font-size: 36px;
+  color: rgb(22, 11, 116);
+  margin-bottom: 15px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.quote-info p {
+  font-size: 20px;
+  margin-left: 16px;
+  color: #0c0c0c;
+  margin-bottom: 30px;
+ 
+}
+
+.contact-box {
+  display: flex;
+ margin-left: 16px;
+  margin-bottom: 20px;
+
+}
+
+.icon-circle {
+  width: 45px;
+  height: 45px;
+  background: rgb(22, 11, 116);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  margin-right: 15px;
+}
+
+.contact-box strong {
+  display: block;
+  font-size: 16px;
+  color: #000;
+}
+
+.contact-box span {
+  display: block;
+  font-weight: bold;
+}
+
+.contact-box a{
+ text-decoration: none;
+  font-weight: bold;
+  display: block;
+  font-size: 16px;
+  color: #000;
+}
+
+.contact-box small {
+  color: #666;
+}
+
+/* FORM CARD */
+.quote-form {
+  background: #fff;
+  padding: 35px;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.quote-form label {
+  font-weight: bold;
+  display: block;
+  margin: 15px 0 6px;
+}
+
+.quote-form input,
+.quote-form select,
+.quote-form textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccd3df;
+  font-size: 15px;
+}
+
+.quote-form input:focus,
+.quote-form textarea:focus,
+.quote-form select:focus {
+  outline: none;
+  border-color: rgb(22, 11, 116);
+}
+
+/* BUTTON */
+.quote-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 14px;
+  background: rgb(22, 11, 116);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.quote-btn:hover {
+  background: blue;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .quote-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+ footer{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.footer {
+  background: linear-gradient(135deg, #0b1220, #0e1a2f);
+  color: #cbd5e1;
+  padding: 60px 20px 30px;
+}
+
+.footer-container {
+ display: flex;
+ justify-content: space-around;
+ align-content: center;
+ 
+}
+
+.footer h3 {
+  color: #ffffff;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+
+.footer-text {
+  font-size: 15px;
+
+
+}
+
+.footer li {
+  list-style: none;
+  
+}
+
+.footer li {
+  margin-bottom: 10px;
+}
+
+.footer li a {
+  text-decoration: none;
+  color: #cbd5e1;
+  transition: color 0.3s ease;
+  margin-right: 20px;
+}
+
+.footer li a:hover {
+  color: #22c55e;
+}
+
+.footer-col {
+  font-size: 15px;
+  margin-bottom: 10px;
+  line-height: 1.6;
+  
+  
+}
+
+
+.footer-col h3{
+ 
+  margin-bottom: 10px;
+  
+}
+.social{
+    display: flex;
+   justify-content: center;
+   font-size: 20px;
+   
+}
+.footer-bottom {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
+  font-size: 17px;
+  color: #94a3b8;
+}
+
+/* ------------------ PROFESSIONAL MOBILE RESPONSIVE FIXES ------------------ */
+
+
+
+@media (max-width: 1024px) {
+    /* Hero Section */
+    .hero h1 {
+        font-size: 48px;
+        line-height: 1.2;
+        margin-top: 50%;
+    }
+ .hero {
+      padding-bottom: 0%;
+padding-bottom: 1rem;
+
+margin-bottom: 1rem;
+     
+ }
+
+    .hero .pp {
+        font-size: 18px;
+    }
+    .button1, .button2 {
+        padding: 16px 25px;
+        font-size: 16px;
+    }
+
+    /* About Section */
+    p.features-paragraph {
+        margin: 0 50px;
+        font-size: 18px;
+    }
+    #about {
+        margin: 30px 20px;
+        padding: 2rem;
+    }
+
+    /* Why Choose Us Section */
+    .flex-container {
+        flex-direction: column;
+        padding: 3rem 1rem;
+        text-align: center;
+    }
+    .flex-container .items {
+        margin-bottom: 25px;
+    }
+}
+
+/* ------------------ MOBILE SCREENS ------------------ */
+@media (max-width: 768px) {
+    /* Header adjustments */
+    .logo h2 {
+        font-size: 20px;
+        margin-right: 24px;
+    }
+
+    .logo{
+        margin-left: 30px;
+    }
+    /* Hero */
+    .hero h1 {
+        font-size: 32px;
+    }
+    .hero .pp {
+        font-size: 16px;
+    }
+    .button1, .button2 {
+        padding: 12px 20px;
+        font-size: 14px;
+        margin-top: 12px;
+    }
+
+    /* About Section */
+    p.features-paragraph {
+        margin: 0 20px;
+        font-size: 16px;
+    }
+    #about {
+        margin: 20px 10px;
+        padding: 1.5rem;
+    }
+
+    /* Why Choose Us */
+    .flex-container {
+        flex-direction: column;
+        padding: 2rem 1rem;
+        text-align: center;
+    }
+    .flex-container .items {
+        margin-bottom: 20px;
+    }
+
+    /* Services Grid */
+    .grid1, .grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    .grid1 img, .grid img {
+        width: 100%;
+        height: auto;
+    }
+    .pwithicons2, .pwithicons {
+        font-size: 16px;
+        padding: 8px;
+    }
+    .ma {
+        margin-top: 50px;
+    }
+
+    /* Service Cards */
+    .services {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .service-card {
+        margin-top: 50px;
+        margin-bottom: 50px;
+    }
+    .content h3 {
+        font-size: 16px;
+    }
+    .content p, .content ul li {
+        font-size: 14px;
+    }
+
+    /* Quote Section */
+    .quote-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .quote-info h2 {
+        font-size: 28px;
+    }
+    .quote-info p {
+        font-size: 14px;
+    }
+    .quote-form {
+        padding: 20px;
+    }
+
+    /* Footer */
+    .footer-container {
+        display: block;
+        margin: 13px;
+
+ justify-content: space-around;
+ align-content: center;
+        
+    }
+    .footer li {
+        margin-bottom: 10px;
+    }
+
+    /* Header spacing */
+    main, section {
+        scroll-margin-top: 100px;
+    }
+}
+
+/* ------------------ SMALL MOBILE SCREENS ------------------ */
+@media (max-width: 480px) {
+
+    .hero h1 {
+        font-size: 28px;
+    }
+    .hero .pp {
+        font-size: 14px;
+    }
+
+    .button1, .button2, .button3 {
+        padding: 10px 18px;
+        font-size: 13px;
+    }
+
+    p.features-paragraph {
+        font-size: 14px;
+        margin: 0 10px;
+    }
+
+    .pwithicons2, .pwithicons1, .pwithicons3 {
+        font-size: 14px;
+        padding: 6px;
+    }
+
+    .grid1 img, .grid img {
+        height: auto;
+    }
+
+    .service-card {
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+
+    .content h3 {
+        font-size: 15px;
+    }
+
+    .content p, .content ul li {
+        font-size: 13px;
+    }
+
+    .quote-info h2 {
+        font-size: 24px;
+    }
+
+    .quote-info p {
+        font-size: 13px;
+    }
+}
+
+/* ------------------ SMOOTH FIXES ------------------ */
+/* Make images responsive */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Add slight hover effect to buttons for professionalism */
+.button1:hover, .button2:hover, .button3:hover, .quote-btn:hover {
+    transform: translateY(-3px);
+    transition: 0.3s ease;
+}
+
+/* Ensure overlay text does not overflow */
+.pwithicons2, .pwithicons {
+    white-space: normal;
+    word-wrap: break-word;
+}
+.menu-toggle i {
+  color: rgb(22, 11, 116); /* Dark blue, visible on white background */
+}
+
+/* Optional: change color on hover */
+.menu-toggle i:hover {
+  color: blue;
+  transition: 0.3s;
+}
